@@ -35,7 +35,16 @@
 <link rel="preconnect" href="https://images.unsplash.com" />
 <link rel="stylesheet" href="styles.css" />
 <link rel="stylesheet" href="brand.css" />
-<style>@keyframes wx-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}.wx-marquee-track:hover{animation-play-state:paused}@media(prefers-reduced-motion:reduce){.wx-marquee-track{animation:none!important}}img{max-width:100%}</style>
+<style>@keyframes wx-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}.wx-marquee-track:hover{animation-play-state:paused}@media(prefers-reduced-motion:reduce){.wx-marquee-track{animation:none!important}}img{max-width:100%}
+@media(max-width:768px){
+  .wx-nav-inner{flex-direction:column!important;align-items:center!important;gap:10px 0!important;text-align:center}
+  .wx-nav-inner .wx-nav-brand{margin-right:0!important;justify-content:center!important}
+  .wx-nav-links{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:8px 16px!important;width:100%}
+  .wx-nav-links a{font-size:13.5px!important}
+  .wx-top-bar-inner{justify-content:center!important;text-align:center}
+  .wx-top-bar-inner a{margin-left:0!important}
+}
+</style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -311,26 +320,28 @@
 
 <div style="position:sticky;top:0;z-index:40">
   <div style="background:var(--navy);color:#f6f5f1;font-size:12.5px;letter-spacing:0.06em;text-transform:uppercase">
-    <div style="max-width:1240px;margin:0 auto;padding:9px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center">
+    <div class="wx-top-bar-inner" style="max-width:1240px;margin:0 auto;padding:9px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center">
       <span style="color:var(--gold)">Write with excellence</span>
       <span style="opacity:.75">Free quote in 30 minutes</span>
       <a href="https://wa.me/94719188867?text=Hi%20Writexel%2C%20I%20need%20a%20quote%20for%20my%20academic%20work." target="_blank" rel="noopener" style="color:#f6f5f1;margin-left:auto;border-bottom:1px solid var(--gold)">WhatsApp +94 71 918 8867</a>
     </div>
   </div>
   <nav style="background:var(--color-bg);border-bottom:2px solid var(--navy)">
-    <div style="max-width:1240px;margin:0 auto;padding:14px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px">
-      <a href="index.html" style="display:flex;align-items:center;gap:12px;margin-right:auto;color:var(--color-text)">
+    <div class="wx-nav-inner" style="max-width:1240px;margin:0 auto;padding:14px clamp(20px,5vw,64px);display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px">
+      <a href="index.html" class="wx-nav-brand" style="display:flex;align-items:center;gap:12px;margin-right:auto;color:var(--color-text)">
         <img loading="lazy" decoding="async" src="assets/writexel-mark-dark.png" alt="" style="height:40px;width:auto;display:block" />
         <span style="display:block">
           <span style="display:block;font-family:var(--font-body);font-weight:700;font-size:19px;letter-spacing:0.16em;line-height:1.1;color:var(--navy)">WRITE<span style="color:var(--gold)">XEL</span></span>
           <span style="display:block;font-family:var(--font-heading);font-style:italic;font-size:12.5px;line-height:1.4;color:color-mix(in srgb,var(--color-text) 62%,transparent)">Study consulting · Sri Lanka</span>
         </span>
       </a>
-      <a href="index.html" style="font-size:14.5px;color:var(--color-text)">Home</a>
-      <a href="services.html" style="font-size:14.5px;color:var(--color-text)">Services</a>
-      <a href="about.html" style="font-size:14.5px;color:var(--color-text)">About &amp; team</a>
-      <a href="index.html#reviews" style="font-size:14.5px;color:var(--color-text)">Reviews</a>
-      <a href="order.html" class="btn btn-primary" style="color:#f6f5f1;font-size:14px;padding:11px 18px;background:var(--navy)">Make an order</a>
+      <div class="wx-nav-links" style="display:flex;align-items:center;gap:14px 22px">
+        <a href="index.html" style="font-size:14.5px;color:var(--color-text)">Home</a>
+        <a href="services.html" style="font-size:14.5px;color:var(--color-text)">Services</a>
+        <a href="about.html" style="font-size:14.5px;color:var(--color-text)">About &amp; team</a>
+        <a href="index.html#reviews" style="font-size:14.5px;color:var(--color-text)">Reviews</a>
+        <a href="order.html" class="btn btn-primary" style="color:#f6f5f1;font-size:14px;padding:11px 18px;background:var(--navy)">Make an order</a>
+      </div>
     </div>
   </nav>
 </div>
